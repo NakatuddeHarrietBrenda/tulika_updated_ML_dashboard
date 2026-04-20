@@ -1,24 +1,47 @@
-import logo from './logo.svg';
-import './App.css';
+import { Routes, Route } from "react-router-dom";
+import Login from "./pages/Login";
+
+import Dashboard from "./pages/Dashboard";
+import Recommend from "./pages/RecommendationComponent";
+import Sentiment from "./pages/SentimentAnalysisComponent";
+import Segmentation from "./pages/Segmentation";
+
+import ProtectedRoute from "./Auth/ProtectedRoute";
+import Layout from "./components/Layout";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Routes>
+
+      {/* PUBLIC */}
+      <Route path="/" element={<Login />} />
+
+      {/* PROTECTED APP */}
+      <Route path="/dashboard" element={
+        <ProtectedRoute>
+          <Layout><Dashboard /></Layout>
+        </ProtectedRoute>
+      } />
+
+      <Route path="/recommend" element={
+        <ProtectedRoute>
+          <Layout><Recommend /></Layout>
+        </ProtectedRoute>
+      } />
+
+      <Route path="/sentiment" element={
+        <ProtectedRoute>
+          <Layout><Sentiment /></Layout>
+        </ProtectedRoute>
+      } />
+
+      <Route path="/segmentation" element={
+        <ProtectedRoute>
+          <Layout><Segmentation /></Layout>
+        </ProtectedRoute>
+      } />
+
+    </Routes>
   );
 }
 

@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #111827;
+}
+
+/* ---------------- LOGIN ---------------- */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #4338ca;
+}
+
+/* ---------------- PAGES ---------------- */
+.page {
+  padding: 30px;
+}
+
+.page h2 {
+  margin-bottom: 20px;
+}
+
+/* ---------------- INPUTS ---------------- */
+input, textarea {
+  width: 250px;
+  padding: 10px;
+  margin: 10px 10px 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+textarea {
+  height: 100px;
+}
+
+/* ---------------- BUTTONS ---------------- */
+button {
+  padding: 10px 15px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3730a3;
+}
+
+/* ---------------- CARDS ---------------- */
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+/* ---------------- SENTIMENT RESULT ---------------- */
+.result {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #10b981;
+}
